@@ -1,0 +1,9 @@
+JSON
+{
+  "name": "OpenClaw Development",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    // Add required tools/languages
+  },
+  "postCreateCommand": "your-setup-script.sh"}
+
